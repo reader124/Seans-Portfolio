@@ -1,86 +1,67 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Sean Reading's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Sean Reading
+Computer Science student and Programmer
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="sereading9999@gmail.com">sereading9999@gmail.com</a>
+| <a href="linkedin.com/in/sean-reading/">My linkedin page</a>
 </div>
 
 
-## Currently
+## Skills
 
-Standing on the shoulders of giants
+Proficient in Python, C#, HTML, Erlang
 
-### Specialized in
+Working knowledge of C++, SQL, Java
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+GIT, Visual Studio, Unity, Intellij IDEA
 
 
-### Research interests
+### Certifications
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+TestOut PC Pro Certification for hardware, software, and OS management
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`September 2020 - December 2026`
+__Brigham Young University - Idaho__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+3.600 GPA
 
-- Sizar
+Took courses including Functional Programming, Parallelism and Concurrency, and Algorithmic Thinking
 
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+Received the Thomas E. Ricks Grant and BYU-Idaho Grant scholarships
 
 
 
-## Awards
 
-`2012`
-President, *Royal Society*, London, UK
+## Work Experience
 
-Associate, *French Academy of Science*, Paris, France
+`January 2023 - August 2024`
+Home Depot - Cashier
 
+Engaged with customers professionally to address needs efficiently using point-of-sale systems and software for smooth transactions
 
+Collaborated with team members to ensure a well-organized and productive work environment
 
-## Publications
+`June 2025 - September 2025`
+Nefco - IT intern
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+Worked in a team to facilitate widespread software and hardware upgrades
 
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+Wrote technical documentation that could be understood by non-technical employees
 
 
-## Occupation
+## Projects
 
-`1600`
-__Royal Mint__, London
+Developed various styles of video games on multiple platforms to learn skills including new languages, game mechanics, animation, 3D-modelling, and app publication
 
-- Warden
-- Minted coins
+Built a game engine in python capable of 3D graphics
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
 
 
 
